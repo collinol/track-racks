@@ -1,0 +1,104 @@
+.container {
+  position: relative;
+  flex: 1;
+}
+
+.trigger {
+  background: rgba(255, 107, 53, 0.2);
+  border: 1px solid rgba(255, 107, 53, 0.4);
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.trigger:hover {
+  background: rgba(255, 107, 53, 0.25);
+}
+
+.arrow {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #1a1a1a;
+  border: 1px solid rgba(255, 107, 53, 0.4);
+  border-radius: 8px;
+  margin-top: 4px;
+  z-index: 100;
+  overflow: hidden;
+}
+
+.searchInput {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.searchInput::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.optionsList {
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.option {
+  padding: 12px;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  transition: background 0.2s;
+}
+
+.option:hover {
+  background: rgba(255, 107, 53, 0.2);
+}
+
+.addNewOption {
+  padding: 12px;
+  cursor: pointer;
+  color: #ff6b35;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+
+.addNewOption:hover {
+  background: rgba(255, 107, 53, 0.2);
+}
+
+.emptyMessage {
+  padding: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+}
+
+.closeButton {
+  padding: 10px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12px;
+  transition: background 0.2s;
+}
+
+.closeButton:hover {
+  background: rgba(255, 255, 255, 0.05);
+}

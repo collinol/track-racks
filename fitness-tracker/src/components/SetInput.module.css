@@ -1,0 +1,92 @@
+.container {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 12px;
+  min-width: 80px;
+  text-align: center;
+  position: relative;
+}
+
+.removeButton {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ff5252;
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  transition: transform 0.2s;
+}
+
+.removeButton:hover {
+  transform: scale(1.1);
+}
+
+.setLabel {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 8px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.weightInput {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #ff6b35;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.weightInput:focus {
+  outline: none;
+}
+
+.repsInput {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.repsInput:focus {
+  outline: none;
+}
+
+.unit {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.divider {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 8px 0;
+}
+
+/* Hide number input spinners */
+.weightInput::-webkit-inner-spin-button,
+.weightInput::-webkit-outer-spin-button,
+.repsInput::-webkit-inner-spin-button,
+.repsInput::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.weightInput,
+.repsInput {
+  -moz-appearance: textfield;
+}

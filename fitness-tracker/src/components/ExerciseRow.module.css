@@ -1,0 +1,59 @@
+.container {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.removeButton {
+  background: rgba(255, 82, 82, 0.2);
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: #ff5252;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.removeButton:hover {
+  background: rgba(255, 82, 82, 0.3);
+}
+
+.setsContainer {
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.setsRow {
+  display: flex;
+  gap: 8px;
+  min-width: min-content;
+}
+
+.addSetButton {
+  background: rgba(255, 107, 53, 0.1);
+  border: 2px dashed rgba(255, 107, 53, 0.3);
+  border-radius: 10px;
+  min-width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff6b35;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.addSetButton:hover {
+  background: rgba(255, 107, 53, 0.2);
+  border-color: rgba(255, 107, 53, 0.5);
+}
